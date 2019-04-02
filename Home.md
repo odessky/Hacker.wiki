@@ -1,7 +1,7 @@
 Для игры в Хакер вам потребуются:
 
 * [Колода карт UNO](https://ru.wikipedia.org/wiki/Уно)
-* [Знания правил игры](/Правила игры)
-* [Понимание игровых терминов](/Жаргон)
+* [Знания правил игры](https://github.com/odessky/Hacker/wiki/Правила-Игры)
+* [Понимание игровых терминов](https://github.com/odessky/Hacker/wiki/Жаргон)
 
-![Колода UNO](https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%BE#/media/File:UNO_cards_deck.svg)
+![Колода UNO](https://upload.wikimedia.org/wikipedia/commons/9/95/UNO_cards_deck.svg)
